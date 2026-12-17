@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Local scratch, logs, captures
+*.log
+scratch/
+captures/
+
+# Never commit personal identifiers / secrets
+secrets*
+*.imei
+my-*.txt
